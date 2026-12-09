@@ -11,8 +11,7 @@
         "experimentalDecorators": true,
         "emitDecoratorMetadata": true,
         "noLib": false,
-        "preserveConstEnums": true,
-        "suppressImplicitAnyIndexErrors": true
+        "preserveConstEnums": true
     },
     "filesGlob": [
         "**/*.ts",
