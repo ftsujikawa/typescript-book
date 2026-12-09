@@ -22,3 +22,8 @@ _book
 *.epub
 *.mobi
 *.pdf
+
+# Generated review output
+code/*.log
+code/cl_watcher_result.json
+code/zod_sample_result.json
